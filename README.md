@@ -31,7 +31,7 @@
 - **Live Domain Hack & Prefix/Suffix Brand Generator (185+ IANA TLDs):** [Interactive Generator](https://zcoldwater.github.io/brandshield-cli/domain-hack-generator.html)
 - **2026 Top 100 AI Startups TLD Benchmark (`.ai` 41% vs `.com` 40% & Aftermarket Study):** [Interactive Report](https://zcoldwater.github.io/brandshield-cli/ai-startup-tld-benchmark-2026.html) · [Raw JSON Dataset (N=100)](https://zcoldwater.github.io/brandshield-cli/ai-startup-tld-benchmark-2026.json)
 - **Honest Comparisons:** [InstantDomainSearch vs. BrandShield](https://zcoldwater.github.io/launch-audit-reports/compare/instantdomainsearch-vs-brandshield.html) · [vs. Namecheap, Namechk & USPTO](https://zcoldwater.github.io/brandshield-cli/compare.html)
-- **ShipBastion 4-in-1 Launch Audit Suite (`$5` One-Time — 83% OFF, reg. `$29` — Unlocks VibeShield + InboxShield + CiteReady Pro Fix Packs; BrandShield 100% Free Forever):** [Gumroad Bundle](https://api.shipbastion.com/go/gumroad/launch-stack) · [Direct / USDC Checkout](https://api.shipbastion.com/checkout/launch-stack)
+- **ShipBastion 4-in-1 Launch Audit Suite (`$5` One-Time — 83% OFF, reg. `$29` — Unlocks VibeShield + InboxShield + CiteReady Pro Fix Packs; BrandShield 100% Free Forever):** [ShipBastion Suite](https://shipbastion.com/#pricing) · [Direct / USDC Checkout](https://api.shipbastion.com/checkout/launch-stack)
 
 ---
 
@@ -72,11 +72,11 @@ curl -fsSL "https://brand.shipbastion.com/api/typos?q=Lumora"
 | **28-Variant Typosquatting & Lookalike Shield (`/typos`)** | **100% Free Forever** | Included Free | Included Free |
 | **USPTO Class 009/042 + App Store + Dev Handles** | **100% Free Forever** | Included Free | Included Free |
 | **60-Idea Brand Namer, 50-Brand Batch CSV & A4 PDF** | **100% Free Forever** | Included Free | Included Free |
-| **VibeShield Pro Fix Pack** (JS secrets, CSP, Supabase RLS) | Free Live Audit | [$2 Once](https://api.shipbastion.com/go/gumroad/vibeshield) | **Included** |
-| **InboxShield Pro Fix Pack** (SPF Flattener, DKIM, DMARC) | Free Live Audit | [$2 Once](https://api.shipbastion.com/go/gumroad/inboxshield) | **Included** |
-| **CiteReady Pro Fix Pack** (10 AI Bots, Schema, `/llms.txt`) | Free Live Audit | [$2 Once](https://api.shipbastion.com/go/gumroad/citeready) | **Included** |
+| **VibeShield Pro Fix Pack** (JS secrets, CSP, Supabase RLS) | Free Live Audit | [$2 Once](https://shipbastion.com/#pricing) | **Included** |
+| **InboxShield Pro Fix Pack** (SPF Flattener, DKIM, DMARC) | Free Live Audit | [$2 Once](https://inbox.shipbastion.com/#pricing) | **Included** |
+| **CiteReady Pro Fix Pack** (10 AI Bots, Schema, `/llms.txt`) | Free Live Audit | [$2 Once](https://cite.shipbastion.com/#pricing) | **Included** |
 
-**[Open BrandShield v6.5 Free](https://brand.shipbastion.com)** · **[Complete Launch Suite ($5, reg. $29)](https://api.shipbastion.com/go/gumroad/launch-stack)** · **[Direct / USDC Checkout](https://api.shipbastion.com/checkout/launch-stack)**
+**[Open BrandShield v6.5 Free](https://brand.shipbastion.com)** · **[Complete Launch Suite ($5, reg. $29)](https://shipbastion.com/#pricing)** · **[Direct / USDC Checkout](https://api.shipbastion.com/checkout/launch-stack)**
 
 ---
 
@@ -116,10 +116,10 @@ jobs:
 | App | What It Audits Live in `<2s` | Live Free Web App | Fix Pack (One-Time) |
 | :--- | :--- | :--- | :---: |
 | **BrandShield v6.5** | 78+ TLD instant RDAP, real NS aftermarket, `/typos` lookalikes, USPTO Class 009/042 & 60-idea Namer | [brand.shipbastion.com](https://brand.shipbastion.com) | **100% Free Forever** |
-| **VibeShield v7.0** | JS bundle secrets (38+ rules), 10/10 security headers & read-only Supabase RLS probe | [shipbastion.com](https://shipbastion.com) | [$2 Once (reg. $9)](https://api.shipbastion.com/go/gumroad/vibeshield) |
-| **InboxShield v7.2** | Recursive SPF `<=10` flattener, 24-selector DKIM, DMARC, MX & 5 DNSBLs | [inbox.shipbastion.com](https://inbox.shipbastion.com) | [$2 Once (reg. $15)](https://api.shipbastion.com/go/gumroad/inboxshield) |
-| **CiteReady v7.0** | 10 global & China AI search bots, Schema.org Entity Graph & `/llms.txt` compiler | [cite.shipbastion.com](https://cite.shipbastion.com) | [$2 Once (reg. $12)](https://api.shipbastion.com/go/gumroad/citeready) |
-| **4-in-1 Launch Suite** | Unlocks VibeShield + InboxShield + CiteReady Pro in one key (Save 83%) | All 4 Live Web Apps | [$5 Once (reg. $29)](https://api.shipbastion.com/go/gumroad/launch-stack) |
+| **VibeShield v7.0** | JS bundle secrets (38+ rules), 10/10 security headers & read-only Supabase RLS probe | [shipbastion.com](https://shipbastion.com) | [$2 Once (reg. $9)](https://shipbastion.com/#pricing) |
+| **InboxShield v7.2** | Recursive SPF `<=10` flattener, 24-selector DKIM, DMARC, MX & 5 DNSBLs | [inbox.shipbastion.com](https://inbox.shipbastion.com) | [$2 Once (reg. $15)](https://inbox.shipbastion.com/#pricing) |
+| **CiteReady v7.0** | 10 global & China AI search bots, Schema.org Entity Graph & `/llms.txt` compiler | [cite.shipbastion.com](https://cite.shipbastion.com) | [$2 Once (reg. $12)](https://cite.shipbastion.com/#pricing) |
+| **4-in-1 Launch Suite** | Unlocks VibeShield + InboxShield + CiteReady Pro in one key (Save 83%) | All 4 Live Web Apps | [$5 Once (reg. $29)](https://shipbastion.com/#pricing) |
 
 ## Privacy, Support & Legal Notice
 

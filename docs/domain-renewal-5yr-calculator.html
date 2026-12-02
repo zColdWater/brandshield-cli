@@ -221,7 +221,7 @@
     <div style="display:flex;gap:8px;flex-wrap:wrap">
       <a class="btn btn-primary" id="cta-live-check" href="https://brand.shipbastion.com/?q=omniforge">Check Live Availability &amp; USPTO -&gt;</a>
       <a class="btn" href="https://brand.shipbastion.com/tlds">Full 78-TLD Price Matrix -&gt;</a>
-      <a class="btn" href="https://api.shipbastion.com/go/gumroad/suite" target="_blank" rel="noopener">All 4 Launch Audits $5 -&gt;</a>
+      <a class="btn" href="https://shipbastion.com/#pricing" target="_blank" rel="noopener">All 4 Launch Audits $5 -&gt;</a>
     </div>
   </section>
 
@@ -449,7 +449,7 @@
       var t = ev.target && ev.target.closest ? ev.target.closest("a[href]") : null;
       if (!t) return;
       var href = t.getAttribute("href") || "";
-      if (/gumroad\.com|\/go\/gumroad|\/checkout\//i.test(href)) { paywallClicks++; sendTel("paywall"); return; }
+      if (/(#pricing|\/checkout\/)/i.test(href)) { paywallClicks++; sendTel("paywall"); return; }
       if (/^https?:\/\//i.test(href) && href.indexOf(location.origin) !== 0) { outboundClicks++; sendTel("outbound"); }
     }, true);
     document.addEventListener("visibilitychange", function () {

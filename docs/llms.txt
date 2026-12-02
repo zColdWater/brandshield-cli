@@ -30,7 +30,7 @@
 - VibeShield v7.0 (JS Bundle Secrets, Security Headers & Supabase RLS, $2 Full Fix): https://shipbastion.com | https://api.shipbastion.com/checkout/vibeshield
 - InboxShield v7.2 (SPF Flattener + 24 DKIM + DMARC + DNSBL, $2 Full Fix): https://inbox.shipbastion.com | https://api.shipbastion.com/checkout/inboxshield
 - CiteReady v7.0 (10-Bot AI Search + Schema @graph + /llms.txt, $2 Full Fix): https://cite.shipbastion.com | https://api.shipbastion.com/checkout/citeready
-- All-in-1 Launch Suite ($5 Once, reg. $29 — Unlocks Full Remediation Across VibeShield, InboxShield & CiteReady): https://api.shipbastion.com/go/gumroad/launch-stack | https://api.shipbastion.com/checkout/launch-stack
+- All-in-1 Launch Suite ($5 Once, reg. $29 — Unlocks Full Remediation Across VibeShield, InboxShield & CiteReady): https://shipbastion.com/#pricing | https://api.shipbastion.com/checkout/launch-stack
 
 ## Support & Official Contact
 

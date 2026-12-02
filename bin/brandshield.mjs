@@ -10,7 +10,7 @@
  *   https://brand.shipbastion.com
  *
  * Pre-launch Security, Email DNS & AI Search Fix Suite ($5 one-time, reg. $29):
- *   https://api.shipbastion.com/go/gumroad/launch-stack
+ *   https://shipbastion.com/#pricing
  */
 
 import fs from "node:fs";
@@ -19,7 +19,7 @@ const DIAGNOSTIC_API = "https://brand.shipbastion.com";
 const TYPOS_URL = "https://brand.shipbastion.com/typos";
 const TLDS_URL = "https://brand.shipbastion.com/tlds";
 const NAMER_URL = "https://brand.shipbastion.com/namer";
-const STACK_URL = "https://api.shipbastion.com/go/gumroad/launch-stack";
+const STACK_URL = "https://shipbastion.com/#pricing";
 const STACK_DIRECT_URL = "https://api.shipbastion.com/checkout/launch-stack";
 const COMPARE_URL = "https://zcoldwater.github.io/brandshield-cli/compare.html";
 
@@ -113,7 +113,7 @@ ${C.bold}100% FREE WEB SCANNER & SUITE (NO LOGIN, NO PAYWALL)${C.reset}
 
 ${C.bold}SHIPBASTION 4-IN-1 LAUNCH AUDIT SUITE ($5 Once — 83% OFF, reg. $29)${C.reset}
   Unlocks VibeShield (JS Secrets/CSP/RLS) + InboxShield (SPF/DKIM/DMARC) + CiteReady (AI SEO):
-  Gumroad: ${C.cyan}${STACK_URL}${C.reset}
+  Pricing: ${C.cyan}${STACK_URL}${C.reset}
   Direct:  ${C.cyan}${STACK_DIRECT_URL}${C.reset}
 `);
 }
@@ -499,7 +499,7 @@ async function main() {
         `  • 78-TLD Cross-Registrar Matrix & 60-Idea AI Namer:      ${C.cyan}${TLDS_URL}${C.reset}\n` +
         `${C.bold}Launching soon? ShipBastion 4-in-1 Launch Audit Suite ($5 Once — 83% OFF, reg. $29):${C.reset}\n` +
         `  Unlocks VibeShield (JS Secrets/CSP/RLS) + InboxShield (SPF/DKIM/DMARC) + CiteReady Pro:\n` +
-        `  • Gumroad (Card/PayPal):   ${C.bold}${C.cyan}${STACK_URL}${C.reset}\n` +
+        `  • ShipBastion Pro:         ${C.bold}${C.cyan}${STACK_URL}${C.reset}\n` +
         `  • Direct / USDC Checkout:  ${C.cyan}${STACK_DIRECT_URL}${C.reset}\n` +
         `${C.bold}${C.magenta}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${C.reset}\n`
     );
